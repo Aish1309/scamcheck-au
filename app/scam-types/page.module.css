@@ -1,0 +1,127 @@
+
+.page {
+  width: min(100% - 40px, 1100px);
+  margin: 0 auto;
+  padding: 100px 0 80px;
+}
+
+.hero {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 70px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #b85b42;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin: 20px 0;
+}
+
+.hero > p {
+  font-size: 19px;
+  color: #686868;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #e9e7e4;
+  border-radius: 18px;
+  padding: 30px;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+.number {
+  color: #b85b42;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card h2 {
+  font-size: 23px;
+  margin: 18px 0 12px;
+}
+
+.card > p,
+.signs p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.signs {
+  background: #f8f5f1;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 22px;
+}
+
+.signs strong {
+  font-size: 14px;
+}
+
+.signs p {
+  margin-bottom: 0;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 80px;
+  padding: 45px 20px;
+  background: #f8f5f1;
+  border-radius: 20px;
+}
+
+.footer h2 {
+  font-size: 28px;
+}
+
+.footer p {
+  color: #666;
+  font-size: 17px;
+}
+
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 28px;
+  background: #111;
+  color: white;
+  border-radius: 50px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding-top: 65px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 25px;
+  }
+}

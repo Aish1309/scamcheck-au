@@ -1,0 +1,167 @@
+[
+  {
+    "id": "government-impersonation",
+    "name": "Government impersonation",
+    "description": "Pretends to be myGov, the ATO, Medicare, Centrelink or another government service to steal personal details or money.",
+    "claimedSenders": ["myGov", "ATO", "Services Australia", "Medicare", "Centrelink"],
+    "keywords": ["myGov", "ATO", "Medicare", "Centrelink", "tax refund", "myGov inbox", "TFN"],
+    "typicalAsk": "personal-details-or-payment",
+    "whatToDo": ["Do not use links in the message.", "Open my.gov.au or the relevant government website yourself.", "Check your myGov inbox or contact the agency using its published details."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the page. Do not download anything or enter more information.", "If you downloaded an app or file, disconnect the device from the internet and get trusted technical help."],
+      "enteredDetails": ["Change your myGov password from the official website or app using a safe device.", "Contact Services Australia or the ATO through their official website if government identity details were exposed."],
+      "paid": ["Contact your bank immediately and ask whether the payment can be stopped or recalled.", "Report the incident to the relevant agency and Scamwatch."]
+    },
+    "reportTo": ["Scamwatch", "Services Australia", "ATO"]
+  },
+  {
+    "id": "delivery",
+    "name": "Fake parcel delivery",
+    "description": "Pretends to be a courier or postal service and asks for a redelivery fee, customs payment or personal details.",
+    "claimedSenders": ["Australia Post", "DHL", "courier"],
+    "keywords": ["parcel", "redelivery", "delivery fee", "customs fee", "missed delivery"],
+    "typicalAsk": "pay-money-or-details",
+    "whatToDo": ["Do not click the message link.", "Track parcels only in the official courier app or by typing its website address yourself."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the page and do not enter any details."],
+      "enteredDetails": ["If you entered card details, contact your bank and ask them to block or replace the card.", "If you entered a password, change it on the real service and anywhere else it was reused."],
+      "paid": ["Contact your bank or card provider immediately and ask about stopping or disputing the payment.", "Report the message to the courier and Scamwatch."]
+    },
+    "reportTo": ["Scamwatch", "Australia Post"]
+  },
+  {
+    "id": "toll-fines",
+    "name": "Toll or traffic fine scam",
+    "description": "Claims you owe a toll, road charge or fine and pressures you to pay through a message link.",
+    "claimedSenders": ["Linkt", "toll operator", "state government"],
+    "keywords": ["unpaid toll", "toll notice", "road toll", "traffic fine", "infringement"],
+    "typicalAsk": "pay-money",
+    "whatToDo": ["Do not pay through the message link.", "Check your account by opening the toll operator's official website or app yourself."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the page and do not enter payment or identity details."],
+      "enteredDetails": ["Contact your bank if you entered card or banking details.", "Change any password you entered if it is used elsewhere."],
+      "paid": ["Contact your bank immediately to ask whether the payment can be stopped.", "Contact the toll operator using the phone number on its official website."]
+    },
+    "reportTo": ["Scamwatch", "Linkt"]
+  },
+  {
+    "id": "banking-payment",
+    "name": "Banking or payment alert",
+    "description": "Pretends to be a bank or payment service and uses a fake transaction, account warning or security alert to get information or money.",
+    "claimedSenders": ["CommBank", "NAB", "ANZ", "Westpac", "bank"],
+    "keywords": ["unusual transaction", "account suspended", "netbank", "bank transfer", "safe account", "card blocked"],
+    "typicalAsk": "credentials-or-transfer",
+    "whatToDo": ["Do not call numbers or use links supplied in the message.", "Open your bank's official app or call the number printed on your card."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the page. Do not install software or continue the conversation."],
+      "enteredDetails": ["Call your bank's fraud team immediately using its app or the number on your card.", "Ask the bank to secure online banking and block affected cards."],
+      "paid": ["Call your bank immediately and ask it to stop or recall the transfer.", "Keep transaction receipts and report the incident to police through ReportCyber if it involved cybercrime."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  },
+  {
+    "id": "family-impersonation",
+    "name": "Hi Mum / Hi Dad impersonation",
+    "description": "Someone pretends to be a family member using a new number and asks for urgent money or help.",
+    "claimedSenders": ["family", "friend"],
+    "keywords": ["hi mum", "hi dad", "new number", "lost my phone"],
+    "typicalAsk": "urgent-transfer",
+    "whatToDo": ["Do not send money yet.", "Call the family member on the number you already have, or ask a question only they would know."],
+    "ifAlreadyActed": {
+      "clicked": ["Do not open further links or attachments. Verify the person's identity another way."],
+      "enteredDetails": ["Contact your bank if you shared financial details and change any exposed passwords."],
+      "paid": ["Contact your bank immediately and ask whether the transfer can be stopped.", "Tell the real family member and report the scam to Scamwatch and ReportCyber if money was lost."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  },
+  {
+    "id": "job-employment",
+    "name": "Job or employment scam",
+    "description": "Offers easy income or a job but asks for upfront fees, deposits, identity documents or cryptocurrency.",
+    "claimedSenders": ["recruiter", "employer", "job platform"],
+    "keywords": ["work from home", "task job", "recruitment fee", "training fee", "earn daily"],
+    "typicalAsk": "upfront-payment-or-identity",
+    "whatToDo": ["Check the employer and vacancy using contact details found independently.", "Do not pay to get a job or deposit money to unlock tasks."],
+    "ifAlreadyActed": {
+      "clicked": ["Stop interacting and do not install software from the recruiter."],
+      "enteredDetails": ["Contact IDCARE if identity documents or personal information were exposed.", "Change any passwords you shared."],
+      "paid": ["Contact your bank immediately and report the payment.", "Keep messages and receipts, and report the scam to Scamwatch."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  },
+  {
+    "id": "marketplace",
+    "name": "Marketplace or online shopping scam",
+    "description": "A fake buyer, seller or delivery service tries to move a transaction off-platform or obtain payment before goods are received.",
+    "claimedSenders": ["Marketplace seller", "Marketplace buyer", "online store"],
+    "keywords": ["courier fee", "pay outside platform", "deposit to secure", "marketplace"],
+    "typicalAsk": "off-platform-payment",
+    "whatToDo": ["Keep messages and payments on the platform's approved system.", "Do not pay by gift card, cryptocurrency or an unexpected bank transfer."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the link and return to the marketplace using its official app."],
+      "enteredDetails": ["Contact your bank if card or login details were entered and change reused passwords."],
+      "paid": ["Contact your bank or payment provider immediately.", "Report the account and listing to the marketplace and Scamwatch."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  },
+  {
+    "id": "rental-property",
+    "name": "Rental or bond scam",
+    "description": "A fake landlord or agent asks for a deposit, bond or rent before a property can be inspected or verified.",
+    "claimedSenders": ["landlord", "real estate agent", "property manager"],
+    "keywords": ["rental inspection", "bond", "deposit", "lease", "rent"],
+    "typicalAsk": "upfront-rent-or-bond",
+    "whatToDo": ["Do not pay before verifying the property and agent.", "Contact the agency through its independently found website or phone number."],
+    "ifAlreadyActed": {
+      "clicked": ["Do not send documents or money through the link."],
+      "enteredDetails": ["Contact your bank if financial details were entered.", "If identity documents were shared, seek identity theft support."],
+      "paid": ["Contact your bank immediately and ask about recovering the payment.", "Report the listing to the platform and Scamwatch."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  },
+  {
+    "id": "investment-romance",
+    "name": "Investment or romance scam",
+    "description": "Builds trust or promises unusually high returns, then encourages transfers, crypto payments or investment through a fake platform.",
+    "claimedSenders": ["investment adviser", "trading platform", "online contact"],
+    "keywords": ["guaranteed returns", "crypto investment", "trading profits", "investment opportunity", "send bitcoin"],
+    "typicalAsk": "investment-transfer",
+    "whatToDo": ["Do not send more money or pay a fee to release supposed profits.", "Check financial services through ASIC's official registers and speak to your bank independently."],
+    "ifAlreadyActed": {
+      "clicked": ["Stop using the platform and do not install remote access tools."],
+      "enteredDetails": ["Contact your bank and change any exposed passwords.", "Seek identity support if documents were shared."],
+      "paid": ["Contact your bank immediately and ask about recall or dispute options.", "Report investment concerns to ASIC and the incident to Scamwatch or ReportCyber.", "Do not pay anyone promising to recover the money for an upfront fee."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber", "ASIC"]
+  },
+  {
+    "id": "tech-support",
+    "name": "Tech support or remote access scam",
+    "description": "Pretends a device or account has a problem and asks you to call a number, install software or share your screen.",
+    "claimedSenders": ["Microsoft", "Apple", "Telstra", "technical support"],
+    "keywords": ["virus detected", "remote access", "screen sharing", "technical support", "call this number"],
+    "typicalAsk": "remote-access",
+    "whatToDo": ["Do not call the number in a pop-up or unexpected message.", "Do not install remote access software at an unsolicited caller's request."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the browser tab and do not download anything."],
+      "enteredDetails": ["Change exposed passwords from a different, trusted device.", "Contact your bank if banking information was visible or shared."],
+      "paid": ["Contact your bank immediately.", "Disconnect the affected device from the internet and seek trusted technical help.", "Report the incident to ReportCyber."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  },
+  {
+    "id": "subscription-account",
+    "name": "Fake subscription or account alert",
+    "description": "Claims a subscription, cloud account or online service will expire or be closed unless you pay or sign in through a link.",
+    "claimedSenders": ["streaming service", "Apple", "Google", "online service"],
+    "keywords": ["subscription expired", "payment failed", "account will be closed", "renew now"],
+    "typicalAsk": "credentials-or-payment",
+    "whatToDo": ["Do not use the link in the message.", "Check billing or account status by opening the service's official app or website yourself."],
+    "ifAlreadyActed": {
+      "clicked": ["Close the page and do not download files."],
+      "enteredDetails": ["Change the password on the real service and any account where it was reused.", "Contact your bank if payment details were entered."],
+      "paid": ["Contact your bank or payment provider and ask about disputing the charge.", "Check the real account for unauthorised subscriptions or changes."]
+    },
+    "reportTo": ["Scamwatch", "ReportCyber"]
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "id": "australia-post",
+    "name": "Australia Post",
+    "domains": [
+      "auspost.com.au"
+    ],
+    "neverAsksFor": [
+      "gift cards",
+      "card details by text message"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://auspost.com.au/about-us/about-our-site/online-security-scams-fraud",
+    "notes": "Australia Post warns about impersonation messages. Verify the exact message rules on its current security page before relying on this registry.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "scams@auspost.com.au",
+        "url": "https://auspost.com.au/about-us/about-our-site/online-security-scams-fraud"
+      }
+    ]
+  },
+  {
+    "id": "mygov",
+    "name": "myGov",
+    "domains": [
+      "my.gov.au"
+    ],
+    "neverAsksFor": [
+      "passwords by message",
+      "sign-in details by message"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://my.gov.au/en/about/privacy-and-security/security/mygov-scams/how-to-spot-a-mygov-scam",
+    "notes": "myGov says users should sign in through the official app or by entering my.gov.au themselves.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "reportascam@servicesaustralia.gov.au",
+        "url": "https://my.gov.au/en/about/privacy-and-security/security/mygov-scams/how-to-spot-a-mygov-scam"
+      }
+    ]
+  },
+  {
+    "id": "ato",
+    "name": "Australian Taxation Office",
+    "domains": [
+      "ato.gov.au"
+    ],
+    "neverAsksFor": [
+      "passwords by SMS or email",
+      "myGov sign-in details by unsolicited message"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.ato.gov.au/online-services/scams-cyber-safety-and-identity-protection/scam-alerts",
+    "notes": "ATO scam guidance says unsolicited messages should not direct users to login pages or request personal information by SMS or email.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "ReportScams@ato.gov.au",
+        "url": "https://www.ato.gov.au/online-services/scams-cyber-safety-and-identity-protection/scam-alerts"
+      }
+    ]
+  },
+  {
+    "id": "services-australia",
+    "name": "Services Australia (Medicare and Centrelink)",
+    "domains": [
+      "servicesaustralia.gov.au"
+    ],
+    "neverAsksFor": [
+      "myGov sign-in details through social media",
+      "payment to fix an account through a message link"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.servicesaustralia.gov.au/scams-and-identity-theft",
+    "notes": "Covers Services Australia, Medicare and Centrelink. myGov is separately registered above.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "reportascam@servicesaustralia.gov.au",
+        "url": "https://www.servicesaustralia.gov.au/report-services-australia-or-mygov-scam"
+      }
+    ]
+  },
+  {
+    "id": "linkt",
+    "name": "Linkt / Transurban",
+    "domains": [
+      "linkt.com.au",
+      "transurban.com",
+      "transurban.com.au"
+    ],
+    "trustedSubdomains": [
+      "tollnotice.linkt.com.au",
+      "manage.linkt.com.au",
+      "digital.linkt.com.au",
+      "pay.linkt.com.au",
+      "info.linkt.com.au"
+    ],
+    "neverAsksFor": [
+      "financial information through SMS or email payment links"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.linkt.com.au/help/security/is-it-really-from-us",
+    "notes": "Linkt publishes these trusted web addresses and says it does not ask customers to provide payment details via SMS or email links.",
+    "reporting": [
+      {
+        "type": "website",
+        "value": "Linkt online scam reporting",
+        "url": "https://www.linkt.com.au/help/security/latest-scams"
+      }
+    ]
+  },
+  {
+    "id": "commbank",
+    "name": "CommBank",
+    "domains": [
+      "commbank.com.au",
+      "netbank.com.au"
+    ],
+    "neverAsksFor": [
+      "NetBank password or NetCode by message",
+      "gift cards",
+      "moving money to a safe account"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.commbank.com.au/support/security.html",
+    "notes": "CommBank's security page identifies commbank.com.au and netbank.com.au as channels to access banking.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "hoax@cba.com.au",
+        "url": "https://www.commbank.com.au/support/security.html"
+      }
+    ]
+  },
+  {
+    "id": "nab",
+    "name": "NAB",
+    "domains": [
+      "nab.com.au"
+    ],
+    "neverAsksFor": [
+      "personal information by unexpected text or email",
+      "transfers to a safe account"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.nab.com.au/about-us/security/latest-fraud-scam-alerts",
+    "notes": "NAB recommends contacting it through its app, card or official website and warns about unexpected SMS links.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "phish@nab.com.au",
+        "url": "https://www.nab.com.au/about-us/security/latest-fraud-scam-alerts"
+      }
+    ]
+  },
+  {
+    "id": "anz",
+    "name": "ANZ",
+    "domains": [
+      "anz.com.au"
+    ],
+    "neverAsksFor": [
+      "passwords or PINs by message",
+      "unexpected transfer to a safe account"
+    ],
+    "verificationStatus": "needs-manual-confirmation",
+    "verificationUrl": "https://www.anz.com.au/security/",
+    "notes": "Domain is included as the bank's commonly published Australian web address; confirm current official-domain and message policies directly before production use.",
+    "reporting": [
+      {
+        "type": "website",
+        "value": "ANZ security centre",
+        "url": "https://www.anz.com.au/security/"
+      }
+    ]
+  },
+  {
+    "id": "westpac",
+    "name": "Westpac",
+    "domains": [
+      "westpac.com.au"
+    ],
+    "neverAsksFor": [
+      "sign-in through an unexpected email or SMS link",
+      "passwords or security codes by unsolicited message"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.westpac.com.au/security/latest-scams/",
+    "notes": "Westpac's scam guidance recommends accessing online banking by typing westpac.com.au or using its app.",
+    "reporting": [
+      {
+        "type": "email",
+        "value": "hoax@westpac.com.au",
+        "url": "https://www.westpac.com.au/security/latest-scams/"
+      }
+    ]
+  },
+  {
+    "id": "scamwatch",
+    "name": "Scamwatch",
+    "domains": [
+      "scamwatch.gov.au"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.scamwatch.gov.au/report-a-scam",
+    "notes": "Australian Competition and Consumer Commission National Anti-Scam Centre reporting service.",
+    "reporting": [
+      {
+        "type": "website",
+        "value": "Report a scam to Scamwatch",
+        "url": "https://www.scamwatch.gov.au/report-a-scam"
+      }
+    ]
+  },
+  {
+    "id": "reportcyber",
+    "name": "ReportCyber / Australian Cyber Security Centre",
+    "domains": [
+      "cyber.gov.au"
+    ],
+    "verificationStatus": "official-site-checked",
+    "verificationUrl": "https://www.cyber.gov.au/submit-a-report?report_type=individual",
+    "notes": "ReportCyber is accessed through the Australian Cyber Security Centre website.",
+    "reporting": [
+      {
+        "type": "website",
+        "value": "Report a cybercrime through ReportCyber",
+        "url": "https://www.cyber.gov.au/submit-a-report?report_type=individual"
+      }
+    ]
+  }
+]

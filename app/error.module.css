@@ -1,0 +1,5 @@
+.page { width: min(620px, calc(100% - 40px)); margin: 15vh auto; text-align: center; }
+.page h1 { font-family: var(--font-heading); font-size: 36px; }
+.page p { color: var(--color-body); font-size: 18px; }
+.page button { min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--color-ink); color: white; cursor: pointer; }
+.page a { display: block; margin-top: 20px; }

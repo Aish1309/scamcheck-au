@@ -1,0 +1,71 @@
+.result { width: min(100%, 720px); margin: 28px auto 10px; padding: 0 0 12px; text-align: left; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.backLink { display: inline-block; margin: 0 0 27px; padding: 0; border: 0; background: transparent; color: var(--color-body); font: inherit; font-size: 14px; cursor: pointer; }
+.backLink:hover { text-decoration: underline; text-underline-offset: 3px; }
+.meta { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 9px; min-height: 32px; padding: 5px 13px; border: 1px solid var(--color-line); border-radius: var(--radius-pill); color: var(--color-body); font-size: 13px; }
+.dot { width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: var(--color-accent); }
+.mode { padding-left: 8px; border-left: 1px solid var(--color-line); color: var(--color-muted); }
+.verdict { margin: 16px 0 12px; color: var(--color-ink); font-family: var(--font-heading); font-size: clamp(2.8rem, 8vw, 4.6rem); font-weight: 650; letter-spacing: -2.8px; line-height: 1.05; }
+.summary { max-width: 650px; margin: 0 0 24px; color: var(--color-body); font-size: 18px; line-height: 1.55; }
+.score {
+  display: block;
+  width: 100%;
+  height: 6px;
+  min-height: 6px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--color-line);
+}
+
+.score span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-accent);
+  transition: width 0.4s ease;
+}
+.scoreLabels {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 8px 0 25px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+.scoreHeader {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  color: var(--color-body);
+  font-size: 14px;
+}
+
+.scoreHeader strong {
+  color: var(--color-ink);
+  font-size: 16px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.section { margin-top: 24px; }
+.section h3 { margin: 0; padding: 0 0 8px; border-bottom: 1px solid var(--color-line); color: var(--color-ink); font-family: var(--font-heading); font-size: 22px; letter-spacing: -.5px; }
+.flagList, .stepsList { margin: 0; padding: 0; list-style: none; }
+.flagList li, .stepsList li { display: grid; grid-template-columns: 50px 1fr; gap: 14px; padding: 17px 0; border-bottom: 1px solid var(--color-line); }
+.number { color: var(--color-accent-dark); font-size: 14px; font-weight: 750; }
+.flagList strong { color: var(--color-ink); font-size: 16px; }
+.flagList p { margin: 3px 0 0; color: var(--color-muted); font-size: 15px; line-height: 1.5; }
+.stepsList li > span { color: var(--color-muted); font-size: 14px; }
+.stepsList p { margin: 0; color: var(--color-ink); font-size: 16px; line-height: 1.5; }
+.empty { margin: 15px 0; color: var(--color-body); font-size: 15px; line-height: 1.5; }
+.notice { margin: 16px 0; padding: 12px 14px; border-left: 3px solid var(--color-accent); background: var(--color-surface-soft); color: var(--color-body); font-size: 14px; line-height: 1.5; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.secondaryButton, .primaryButton { min-height: 48px; padding: 0 21px; border: 1px solid var(--color-ink); border-radius: var(--radius-pill); font-size: 14px; font-weight: 650; cursor: pointer; }
+.secondaryButton { color: var(--color-ink); background: white; }
+.primaryButton { color: white; background: var(--color-ink); }
+.secondaryButton:hover { background: var(--color-surface-soft); }
+.primaryButton:hover { opacity: .85; }
+.report { margin: 26px 0 0; color: var(--color-muted); font-size: 13px; }
+.report a { color: var(--color-body); text-underline-offset: 2px; }
+.disclaimer { margin: 26px 0 0; color: var(--color-muted); font-size: 12px; line-height: 1.5; }
+@media (max-width: 600px) { .result { margin-top: 22px; } .backLink { margin-bottom: 20px; } .verdict { font-size: clamp(2.6rem, 12vw, 4rem); letter-spacing: -2px; } .summary { font-size: 17px; } .flagList li, .stepsList li { grid-template-columns: 36px 1fr; gap: 10px; } .actions { flex-direction: column; } .actions button { width: 100%; } }
